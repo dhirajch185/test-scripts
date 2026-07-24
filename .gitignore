@@ -42,3 +42,12 @@ terraform.rc
 # Optional: ignore plan files saved before destroying Terraform configuration
 # Uncomment the line below if you want to ignore planout files.
 # planout
+
+# Node.js (vts-server)
+node_modules/
+npm-debug.log*
+
+# vts-server persisted data files (keep the directory itself via .gitkeep)
+vts-server/data/*.json
+vts-server/data/*.csv
+!vts-server/data/.gitkeep

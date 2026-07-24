@@ -1,0 +1,17 @@
+{
+  "name": "vts-server",
+  "version": "1.0.0",
+  "description": "Lightweight in-memory virtual table server (VTS-style) for feeding unique test data and counters to JMeter over HTTP.",
+  "main": "server.js",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "smoke": "bash test/smoke.sh"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
